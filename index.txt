@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/OpenSandbox/_next/static/chunks/1ya6fop6b4tl_.js"
+3:"/OpenSandbox/_next/static/chunks/2y-8twr5rwjjz.js"
+4:"/OpenSandbox/_next/static/chunks/0nye-75vm1i3p.js"
+5:"/OpenSandbox/_next/static/chunks/0c8gt1k2ufr53.js"
+6:I[65940,["$2","$3","$4","$5"],"RootProvider"]
+7:"StaticSearchDialog"
+8:I[84404,["$2","$3","$4","$5"],"$7"]
+9:I[53673,["$2","$3","$4","$5"],"default"]
+a:I[98980,["$2","$3","$4","$5"],"default"]
+b:"/OpenSandbox/_next/static/chunks/2yapalz7ihc3x.js"
+c:I[29306,["$2","$3","$4","$5","$b"],"default"]
+e:"/OpenSandbox/_next/static/chunks/39lux95wal1d5.js"
+f:"/OpenSandbox/_next/static/chunks/2-vlpv50mys1v.js"
+10:I[12416,["$2","$3","$4","$5","$e","$f"],"CyberNavbar"]
+11:I[96938,["$2","$3","$4","$5","$e","$f"],"HeroTopology"]
+12:I[32750,["$2","$3","$4","$5","$e","$f"],"LandingSections"]
+13:I[17268,["$2","$3","$4","$5"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[17268,["$2","$3","$4","$5"],"$16"]
+19:"MetadataBoundary"
+1a:I[17268,["$2","$3","$4","$5"],"$19"]
+1c:I[97536,["$2","$3","$4","$5"],"default",1]
+:HL["/OpenSandbox/_next/static/chunks/3sv1mtf2oux-d.css","style"]
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[#05070b] text-white","children":[["$","$L10",null,{}],["$","main",null,{"children":[["$","$L11",null,{}],["$","$L12",null,{}]]}]]}],[["$","script","script-0",{"src":"/OpenSandbox/_next/static/chunks/39lux95wal1d5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/OpenSandbox/_next/static/chunks/2-vlpv50mys1v.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/OpenSandbox/_next/static/chunks/3sv1mtf2oux-d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/OpenSandbox/_next/static/chunks/1ya6fop6b4tl_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/OpenSandbox/_next/static/chunks/2y-8twr5rwjjz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/OpenSandbox/_next/static/chunks/0nye-75vm1i3p.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/OpenSandbox/_next/static/chunks/0c8gt1k2ufr53.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-screen flex-col antialiased","children":["$","$L6",null,{"theme":{"enabled":true,"defaultTheme":"dark","attribute":"class"},"search":{"SearchDialog":"$8"},"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/OpenSandbox/_next/static/chunks/3sv1mtf2oux-d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"5T0lI7QpcDI0Z37UBUiZl"}
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[10497,["$2","$3","$4","$5"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"OpenSandbox — Universal Sandbox Infrastructure for AI Applications"}],["$","meta","1",{"name":"description","content":"Run AI agents on your own infrastructure. Isolated environments for code execution, browsers, desktops, and Firecracker microVMs from Docker to Kubernetes."}],["$","meta","2",{"property":"og:title","content":"OpenSandbox Documentation"}],["$","meta","3",{"property":"og:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","meta","4",{"name":"twitter:card","content":"summary"}],["$","meta","5",{"name":"twitter:title","content":"OpenSandbox Documentation"}],["$","meta","6",{"name":"twitter:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","link","7",{"rel":"icon","href":"/OpenSandbox/favicon.svg"}],["$","$L1d","8",{}]]

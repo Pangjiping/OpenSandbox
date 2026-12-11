@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/OpenSandbox/_next/static/chunks/1ya6fop6b4tl_.js"
+5:"/OpenSandbox/_next/static/chunks/2y-8twr5rwjjz.js"
+6:"/OpenSandbox/_next/static/chunks/0nye-75vm1i3p.js"
+7:"/OpenSandbox/_next/static/chunks/0c8gt1k2ufr53.js"
+8:I[53673,["$4","$5","$6","$7"],"default"]
+9:I[98980,["$4","$5","$6","$7"],"default"]
+e:"/OpenSandbox/_next/static/chunks/0pz2vjze5azmu.js"
+f:"/OpenSandbox/_next/static/chunks/3rwep692pvq_x.js"
+10:"/OpenSandbox/_next/static/chunks/05sq47b6-1xuv.js"
+11:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsPage"]
+12:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsTitle"]
+13:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsDescription"]
+14:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsBody"]
+15:I[99703,["$4","$5","$6","$7","$e","$f","$10"],""]
+16:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"EditOnGitHub"]
+17:I[17268,["$4","$5","$6","$7"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[17268,["$4","$5","$6","$7"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[17268,["$4","$5","$6","$7"],"$1d"]
+1f:I[10497,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L11",null,{"toc":[{"title":"Lifecycle and security","url":"#lifecycle-and-security","depth":2},{"title":"Operations","url":"#operations","depth":2}],"tableOfContent":{"style":"clerk"},"children":[["$","$L12",null,{"className":"font-semibold tracking-tight","children":"Feature Guides"}],["$","$L13",null,{"children":"Guides to sandbox lifecycle, isolation, networking, and security."}],["$","$L14",null,{"children":["\n",["$","p","p-0",{"children":["Use these guides to add capabilities to a working ",["$","$L15","a-0",{"href":"/getting-started","children":"sandbox application"}],". Check the ",["$","$L15","a-1",{"href":"/sdks#capability-coverage","children":"SDK capability matrix"}]," for language support."]}],"\n",["$","h2","h2-0",{"id":"lifecycle-and-security","children":"Lifecycle and security"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["$","$L15","a-0",{"href":"/guides/pause-resume","children":"Pause and resume"}]}],"\n",["$","li","li-1",{"children":["$","$L15","a-0",{"href":"/guides/rootfs-only-snapshots","children":"Rootfs-only snapshots"}]}],"\n",["$","li","li-2",{"children":["$","$L15","a-0",{"href":"/guides/lifecycle-hooks","children":"Lifecycle hooks"}]}],"\n",["$","li","li-3",{"children":["$","$L15","a-0",{"href":"/guides/isolation-sessions","children":"Isolation sessions"}]}],"\n",["$","li","li-4",{"children":["$","$L15","a-0",{"href":"/guides/privilege-reduction","children":"In-sandbox privilege reduction"}]}],"\n",["$","li","li-5",{"children":["$","$L15","a-0",{"href":"/guides/credential-vault","children":"Credential Vault"}]}],"\n",["$","li","li-6",{"children":["$","$L15","a-0",{"href":"/guides/egress-upstream-proxy","children":"Chained upstream proxy"}]}],"\n",["$","li","li-7",{"children":["$","$L15","a-0",{"href":"/guides/egress-forward-mode","children":"Egress forward mode"}]}],"\n",["$","li","li-8",{"children":["$","$L15","a-0",{"href":"/guides/secure-access","children":"Secure access"}]}],"\n",["$","li","li-9",{"children":["$","$L15","a-0",{"href":"/guides/fast-sandbox-system-auth","children":"Fast Sandbox system authentication"}]}],"\n",["$","li","li-10",{"children":["$","$L15","a-0",{"href":"/guides/secure-container","children":"Secure container runtimes"}]}],"\n",["$","li","li-11",{"children":["$","$L15","a-0",{"href":"/guides/network-security","children":"Sandbox network security"}]}],"\n",["$","li","li-12",{"children":["$","$L15","a-0",{"href":"/guides/multi-tenancy","children":"Multi-tenancy"}]}],"\n",["$","li","li-13",{"children":["$","$L15","a-0",{"href":"/guides/windows-sandbox","children":"Windows sandboxes"}]}],"\n"]}],"\n",["$","h2","h2-1",{"id":"operations","children":"Operations"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["$","$L15","a-0",{"href":"/guides/telemetry","children":"Telemetry"}]}],"\n"]}]]}],["$","div",null,{"className":"mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-fd-border pt-6 text-xs text-fd-muted-foreground","children":[["$","$L16",null,{"href":"https://github.com/opensandbox-group/OpenSandbox/edit/main/docs/guides/index.md"}],["$","span",null,{"className":"font-mono text-[11px] opacity-80","children":"Copyright © OpenSandbox a Series of LF Projects, LLC"}]]}]]}],[["$","script","script-0",{"src":"/OpenSandbox/_next/static/chunks/3rwep692pvq_x.js","async":true}],["$","script","script-1",{"src":"/OpenSandbox/_next/static/chunks/05sq47b6-1xuv.js","async":true}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"guides","s":["search.json"]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":262176,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Feature Guides | OpenSandbox"}],["$","meta","1",{"name":"description","content":"Guides to sandbox lifecycle, isolation, networking, and security."}],["$","meta","2",{"property":"og:title","content":"OpenSandbox Documentation"}],["$","meta","3",{"property":"og:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","meta","4",{"name":"twitter:card","content":"summary"}],["$","meta","5",{"name":"twitter:title","content":"OpenSandbox Documentation"}],["$","meta","6",{"name":"twitter:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","link","7",{"rel":"icon","href":"/OpenSandbox/favicon.svg"}],["$","$L1f","8",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$c"}},"u":"$@21","b":"5T0lI7QpcDI0Z37UBUiZl"}
+19:null
+21:true
+c:300
+c:C
+a:"$undefined"
+20:"$undefined"
+1a:"$undefined"

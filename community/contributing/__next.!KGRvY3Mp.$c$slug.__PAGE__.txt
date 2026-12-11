@@ -1,0 +1,36 @@
+3:"$Sreact.fragment"
+4:"/OpenSandbox/_next/static/chunks/1ya6fop6b4tl_.js"
+5:"/OpenSandbox/_next/static/chunks/2y-8twr5rwjjz.js"
+6:"/OpenSandbox/_next/static/chunks/0nye-75vm1i3p.js"
+7:"/OpenSandbox/_next/static/chunks/0c8gt1k2ufr53.js"
+8:I[53673,["$4","$5","$6","$7"],"default"]
+9:I[98980,["$4","$5","$6","$7"],"default"]
+e:"/OpenSandbox/_next/static/chunks/0pz2vjze5azmu.js"
+f:"/OpenSandbox/_next/static/chunks/3rwep692pvq_x.js"
+10:"/OpenSandbox/_next/static/chunks/05sq47b6-1xuv.js"
+11:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsPage"]
+12:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsTitle"]
+13:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsDescription"]
+14:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"DocsBody"]
+15:I[63686,["$4","$5","$6","$7","$e","$f","$10"],"EditOnGitHub"]
+16:I[17268,["$4","$5","$6","$7"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[17268,["$4","$5","$6","$7"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[17268,["$4","$5","$6","$7"],"$1c"]
+1e:I[10497,["$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L11",null,{"toc":[{"title":"Project Governance","url":"#project-governance","depth":2},{"title":"Contributor Advancement","url":"#contributor-advancement","depth":2}],"tableOfContent":{"style":"clerk"},"children":[["$","$L12",null,{"className":"font-semibold tracking-tight","children":"Contributing to OpenSandbox"}],["$","$L13",null,{"children":"Guide for contributing to the OpenSandbox project."}],["$","$L14",null,{"children":["\n",["$","p","p-0",{"children":"The contributing guide is maintained in the repository root to keep GitHub's contributor experience consistent."}],"\n",["$","a","a-0",{"href":"https://github.com/opensandbox-group/OpenSandbox/blob/main/CONTRIBUTING.md","target":"_blank","rel":"noopener noreferrer","children":"\n  Read the Contributing Guide on GitHub →\n"}],"\n",["$","h2","h2-0",{"id":"project-governance","children":"Project Governance"}],"\n",["$","p","p-1",{"children":"Governance documents are maintained in the repository:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://github.com/opensandbox-group/OpenSandbox/blob/main/CHARTER.md","target":"_blank","rel":"noopener noreferrer","children":"Technical Charter"}],": formal governance and project policies."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://github.com/opensandbox-group/OpenSandbox/blob/main/GOVERNANCE.md","target":"_blank","rel":"noopener noreferrer","children":"Governance Guide"}],": project working practices."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://github.com/opensandbox-group/OpenSandbox/blob/main/MAINTAINERS.md","target":"_blank","rel":"noopener noreferrer","children":"Maintainer Roster"}],": current project and component maintainers."]}],"\n"]}],"\n",["$","h2","h2-1",{"id":"contributor-advancement","children":"Contributor Advancement"}],"\n",["$","p","p-2",{"children":["For nomination requirements, voting periods, and approval thresholds, see the ",["$","a","a-0",{"href":"https://github.com/opensandbox-group/OpenSandbox/blob/main/GOVERNANCE.md#becoming-a-maintainer","target":"_blank","rel":"noopener noreferrer","children":"Maintainer Advancement Process"}],"."]}]]}],["$","div",null,{"className":"mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-fd-border pt-6 text-xs text-fd-muted-foreground","children":[["$","$L15",null,{"href":"https://github.com/opensandbox-group/OpenSandbox/edit/main/docs/community/contributing.md"}],["$","span",null,{"className":"font-mono text-[11px] opacity-80","children":"Copyright © OpenSandbox a Series of LF Projects, LLC"}]]}]]}],[["$","script","script-0",{"src":"/OpenSandbox/_next/static/chunks/3rwep692pvq_x.js","async":true}],["$","script","script-1",{"src":"/OpenSandbox/_next/static/chunks/05sq47b6-1xuv.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"community/contributing","s":["search.json"]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(docs)","h":262176,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contributing | OpenSandbox"}],["$","meta","1",{"name":"description","content":"Guide for contributing to the OpenSandbox project."}],["$","meta","2",{"property":"og:title","content":"OpenSandbox Documentation"}],["$","meta","3",{"property":"og:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","meta","4",{"name":"twitter:card","content":"summary"}],["$","meta","5",{"name":"twitter:title","content":"OpenSandbox Documentation"}],["$","meta","6",{"name":"twitter:description","content":"Universal Sandbox Infrastructure for AI Applications"}],["$","link","7",{"rel":"icon","href":"/OpenSandbox/favicon.svg"}],["$","$L1e","8",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$c"}},"u":"$@20","b":"5T0lI7QpcDI0Z37UBUiZl"}
+18:null
+20:true
+c:300
+c:C
+a:"$undefined"
+1f:"$undefined"
+19:"$undefined"
